@@ -1,0 +1,36 @@
+body{
+
+    font-family: Arial;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+form{
+
+    background-color: white;
+
+    width: 300px;
+
+    margin: auto;
+
+    padding: 20px;
+
+    border-radius: 10px;
+}
+
+input{
+
+    width: 90%;
+    padding: 10px;
+}
+
+button{
+
+    padding: 10px 20px;
+
+    background-color: blue;
+
+    color: white;
+
+    border: none;
+}
